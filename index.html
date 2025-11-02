@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Посилання</title>
+    <link rel="stylesheet" href="css/buttons.css">
+
+    <script>
+        function UkrainianFlag() {
+        document.body.style.background = "linear-gradient(to bottom, blue 50%, yellow 50%)";
+        const textElement = document.querySelector("p");
+        textElement.style.color = "yellow";
+        textElement.style.fontWeight = "bold";
+        }
+    </script>
+</head>
+<body>
+    <p>Ми вивчаємо посилання</p>
+    <ul>
+        <li><a href="Kyiv.html" class="list" target="_blank">Київ</a></li>
+        <li><a href="https://uk.wikipedia.org/wiki/%D0%9A%D0%B8%D1%97%D0%B2" class="list">Київ wiki</a></li>
+        <li><a href="#" role="button" class="list" onclick="UkrainianFlag()">JavaScript</a></li>
+    </ul>
+
+    <a href="Kyiv.html" class="myButton" target="_blank">Київ</a>
+    <a href="https://en.wikipedia.org/wiki/Kyiv"><button class="button-74" role="button">Kyiv</button></a>
+    
+</body>
+</html>
+
